@@ -1,16 +1,51 @@
-# React + Vite
+#  WeatherScope
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, responsive weather search app built with React and Material UI. Enter any city name to get real-time weather data — temperature, humidity, min/max temps, and current conditions — powered by the OpenWeatherMap API.
 
-Currently, two official plugins are available:
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+-  Search weather by city name
+-  Displays temperature, feels-like, min/max, and humidity
+-  Graceful error handling for invalid city names
+-  Dynamic background imagery based on weather conditions (hot/cold/rainy)
+-  Responsive UI built with Material UI components
 
-## React Compiler
+## Tech Stack
+- **React** (Vite)
+- **Material UI (MUI)** — TextField, Button, Card components
+- **OpenWeatherMap API** — live weather data
+- **JavaScript (ES6+)** — async/await, fetch API
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## How It Works
+1. User enters a city name in a controlled MUI `TextField`
+2. On submit, an async fetch call hits the OpenWeatherMap API
+3. Response data is parsed and passed up to the parent component via props
+4. Weather details render in a Material UI `Card`, with error handling for invalid city names
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+- Node.js installed
+- A free API key from [OpenWeatherMap](https://openweathermap.org/api)
+
+### Installation
+\`\`\`bash
+git clone https://github.com/Shivnesh-Chauhan/weatherscope.git
+cd weatherscope
+npm install
+\`\`\`
+
+### Environment Setup
+Create a \`.env\` file in the root directory:
+\`\`\`
+VITE_API_KEY=your_openweathermap_api_key_here
+
+
+### Run Locally
+\``bash
+npm run dev
+\`\`\`
+
+## Author
+**Shivnesh Chauhan**
+[GitHub](https://github.com/Shivnesh-Chauhan)
